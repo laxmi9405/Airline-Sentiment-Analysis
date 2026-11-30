@@ -122,7 +122,7 @@ Airline-Sentiment-Analysis/
 - Add interactive visualizations and airline comparisons.
 
 ## 👩‍💻 Author
-**Laxmi Shaikh**
+**Laxmi Nagansure**
 
 GitHub: https://github.com/laxmi9405
 
